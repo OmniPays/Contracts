@@ -1,8 +1,9 @@
 # OmniPays Contracts
 
-Soroban contracts for the OmniPays cross-DEX aggregator. The aggregator splits a swap across
-multiple liquidity venues according to a caller-supplied distribution and delegates each hop to a
-protocol-specific adapter.
+[![CI](https://github.com/OmniPays/Contracts/actions/workflows/ci.yml/badge.svg)](https://github.com/OmniPays/Contracts/actions/workflows/ci.yml)
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+
+Soroban smart contracts for the OmniPays cross-DEX aggregator. The aggregator splits swaps across multiple liquidity venues according to a caller-supplied distribution and delegates each hop to a protocol-specific adapter.
 
 ## Architecture
 
