@@ -26,7 +26,7 @@ jobs:
       - name: Install dependencies
         run: yarn install --frozen-lockfile --ignore-scripts
       - name: Typecheck
-        run: yarn tsc --noEmit
+        run: yarn typecheck
 
   rust:
     name: Rust
