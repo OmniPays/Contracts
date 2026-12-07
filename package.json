@@ -10,6 +10,7 @@
   "homepage": "https://github.com/OmniPays/Contracts",
   "scripts": {
     "build": "tsc",
+    "typecheck": "tsc --noEmit",
     "deploy": "tsc && node dist/deploy.js",
     "deploy-phoenix-adapter": "tsc && node dist/deploy_phoenix_adapter.js",
     "deploy-comet-adapter": "tsc && node dist/deploy_comet_adapter.js",
