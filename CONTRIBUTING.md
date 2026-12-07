@@ -9,7 +9,7 @@
 ## Checks
 
 - Rust: `cd contracts && cargo fmt --all --check && cargo test`
-- TypeScript: `npx tsc --noEmit`
+- TypeScript: `npm run typecheck`
 
 ## Notes
 
