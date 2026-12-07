@@ -106,6 +106,12 @@ bash scripts/deploySoroswap.sh testnet  # deploy the Soroswap submodule (optiona
 npm run publish_addresses testnet       # copy .soroban addresses into public/
 ```
 
+## Documentation
+
+- [Contributing](CONTRIBUTING.md)
+- [Security](SECURITY.md)
+- [Changelog](CHANGELOG.md)
+
 ## Audits
 
 - [Runtime Verification audit report](./audits/2024-08-31_Soroswap_Aggregator_Audit_by_RuntimeVerification.pdf)
