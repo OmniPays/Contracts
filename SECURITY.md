@@ -2,7 +2,9 @@
 
 ## Reporting
 
-Report vulnerabilities privately to OmniPays maintainers.
+Report vulnerabilities privately to OmniPays maintainers. Do not open public issues for unpatched vulnerabilities.
+
+Include affected contract/protocol IDs, network, reproduction steps, and impact.
 
 ## Security notes
 
