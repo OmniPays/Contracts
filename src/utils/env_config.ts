@@ -93,7 +93,7 @@ export class EnvConfig {
       (network != "mainnet" && friendbot_url === undefined) ||
       passphrase === undefined
       ) {
-      throw new Error('Error: Configuration is missing required fields, include <network>');
+      throw new Error(`Error: Configuration is missing required fields for network "${network}"`);
     }
     if (   
       admin === undefined ||
