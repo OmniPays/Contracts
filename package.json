@@ -24,7 +24,8 @@
     "test_adapter": "tsc && node dist/test_soroswap_adapter.js",
     "test_phoenix_adapter": "tsc && node dist/test_phoenix_adapter.js",
     "test_comet_adapter": "tsc && node dist/test_comet_adapter.js",
-    "multi_test": "tsc && node dist/multi_test.js"
+    "multi_test": "tsc && node dist/multi_test.js",
+    "check": "npm run typecheck"
   },
   "license": "Apache-2.0",
   "devDependencies": {
