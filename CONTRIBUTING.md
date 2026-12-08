@@ -8,8 +8,14 @@
 
 ## Checks
 
-- Rust: `cd contracts && cargo fmt --all --check && cargo test`
+- Rust: `cd contracts && make fmt && make build && make test`
 - TypeScript: `npm run typecheck`
+
+## Pull requests
+
+- Keep changes focused and network-safe.
+- Update `README.md`/`docs/` when public behavior or scripts change.
+- Do not include secrets, private keys, or local `.env` values.
 
 ## Notes
 
