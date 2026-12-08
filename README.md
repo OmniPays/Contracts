@@ -2,8 +2,10 @@
 
 [![CI](https://github.com/OmniPays/Contracts/actions/workflows/ci.yml/badge.svg)](https://github.com/OmniPays/Contracts/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+[![Node.js](https://img.shields.io/badge/node-%3E%3D20-339933?logo=node.js&logoColor=white)](#quickstart)
+[![Rust](https://img.shields.io/badge/rust-stable-orange?logo=rust&logoColor=white)](#quickstart)
 
-Soroban smart contracts for the OmniPays cross-DEX aggregator. The aggregator splits swaps across multiple liquidity venues according to a caller-supplied distribution and delegates each hop to a protocol-specific adapter.
+Soroban smart contracts for the OmniPays cross-DEX aggregator. The aggregator splits swaps across multiple liquidity venues according to a caller-supplied distribution and delegates each hop to a protocol-specific adapter, enabling best-route execution across supported Stellar/Soroban DEX protocols.
 
 ## Architecture
 
